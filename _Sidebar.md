@@ -13,4 +13,4 @@
 * [Developer Guide](https://github.com/sebastiangoetz/slr-toolkit/blob/master/developer-guide.md)
 * [Setup Guide](./Setup-Guide)
 * [Maven Build](./Maven-Build)
-* [Common errors and problems] (./Common-Problems)
+* [Common errors and problems](./Common-Problems)

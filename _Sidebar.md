@@ -14,3 +14,7 @@
 * [Setup Guide](./Setup-Guide)
 * [Maven Build](./Maven-Build)
 * [Common errors and problems](./Common-Problems)
+
+### Testing the toolkit
+* [Plugin tests](./Plugin-tests)
+* [UI tests](./UI-tests)

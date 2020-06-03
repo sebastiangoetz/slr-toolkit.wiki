@@ -1,6 +1,6 @@
 ## Setup guide for the SLR-Toolkit
 
-1. Download [Oxygen 3a Modeling Tools](https://www.eclipse.org/downloads/packages/release/oxygen/3a/eclipse-modeling-tools) for your platform
+1. Download [Eclipse Modeling Tools 2019-12 (4.14)](https://www.eclipse.org/downloads/packages/release/2019-12/r/eclipse-modeling-tools) for your platform
 
 1. Clone the project: `git clone https://github.com/sebastiangoetz/slr-toolkit` 
 

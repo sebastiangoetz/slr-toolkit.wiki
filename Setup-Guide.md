@@ -12,13 +12,13 @@
 
 > Some of these dependencies may not be available in the repositories anymore. The build should still finish without any errors.
 
-6. Import (_File→Import→General→Existing Projects→Select cloned directory→Select all projects→Finish_) plugins from the project
+6. Import (_File → Import → General → Existing Projects → Select cloned directory → Select all projects → Finish_) plugins from the project
 
-1. Go into a POM with an error and checkout the error message.→ _discover new m2e connectors_ → proceed to install `Tycho Project Configurators` 
+1. Go into a POM with an error and checkout the error message. → _discover new m2e connectors_ → proceed to install `Tycho Project Configurators` 
 
 1. Set target: In Model Explorer open file `de.tudresden.slr.target/de.tudresden.slr.target.target` in Eclipse → _Set as active target platform_ in the upper right
 
-1. Execute Xtext Build: Right-Click `de.tudresden.slr.model.taxonomy/src/de/tudresden/slr/model/taxonomy/GenerateTaxonomy.mwe2` → Run As... -> MWE2 Workflow→Console will open up→Confirm with `y` 
+1. Execute Xtext Build: Right-Click `de.tudresden.slr.model.taxonomy/src/de/tudresden/slr/model/taxonomy/GenerateTaxonomy.mwe2` → _Run As..._ → MWE2 Workflow→Console will open up → Confirm with `y` 
 
 1. Open `de.tudresden.slr.product/slr.product` → _Launch_ (Upper right) → **If it shows an error:** Cancel → Goto: _Run_ → _Run Configurations_ → Third Tab _Plug-ins_ → Click _Add Required Plug-ins_
 

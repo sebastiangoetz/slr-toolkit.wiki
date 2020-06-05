@@ -14,7 +14,7 @@
 
 6. Import (_File → Import → General → Existing Projects → Select cloned directory → Select all projects → Finish_) plugins from the project
 
-1. Go into a POM with an error and checkout the error message. → _discover new m2e connectors_ → proceed to install `Tycho Project Configurators` 
+1. Go into a _pom.xml_ with an error and checkout the error message. → _discover new m2e connectors_ → proceed to install `Tycho Project Configurators` 
 
 1. Set target: In Model Explorer open file `de.tudresden.slr.target/de.tudresden.slr.target.target` in Eclipse → _Set as active target platform_ in the upper right
 

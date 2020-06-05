@@ -18,9 +18,9 @@
 
 1. Set target: In Model Explorer open file `de.tudresden.slr.target/de.tudresden.slr.target.target` in Eclipse → _Set as active target platform_ in the upper right
 
-1. Execute Xtext Build: Right-Click `(Project) de.tudresden.slr.model.taxonomy/src/de/tudresden/slr/model/taxonomy/GenerateTaxonomy.mwe2` → Run As... -> MWE2 Workflow→Console will open up→Confirm with `y` 
+1. Execute Xtext Build: Right-Click `de.tudresden.slr.model.taxonomy/src/de/tudresden/slr/model/taxonomy/GenerateTaxonomy.mwe2` → Run As... -> MWE2 Workflow→Console will open up→Confirm with `y` 
 
-1. Open `(Project) de.tudresden.slr.product/slr.product` → _Launch_ (Upper right) → **If it shows an error:** Cancel → Goto: Run → Run Configurations → Third Tab ''Plug-ins'' → Search for `utils` and tick it
+1. Open `de.tudresden.slr.product/slr.product` → _Launch_ (Upper right) → **If it shows an error:** Cancel → Goto: Run → Run Configurations → Third Tab ''Plug-ins'' → Search for `utils` and tick it
 
 1. Optional: In Run Configurations, tick the "Clear" checkbox for workspace
 

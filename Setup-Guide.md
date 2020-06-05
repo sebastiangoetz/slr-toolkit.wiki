@@ -8,7 +8,7 @@
 
 1. Install [`Maven Tycho Utilities`](https://marketplace.eclipse.org/content/maven-tycho-utilities) via _Help→Eclipse Market Place_ 
 
-1. Install `BIRT Framework`, `Xtext Complete SDK` and `Maven Integration (m2e)` via _Help→Install New Software... _
+1. Install `BIRT Framework`, `Xtext Complete SDK` and `m2e - Maven Integration` via _Help→Install New Software... _
 
 > Some of these dependencies may not be available in the repositories anymore. The build should still finish without any errors.
 

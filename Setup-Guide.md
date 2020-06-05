@@ -16,7 +16,7 @@
 
 1. Go into a POM with an error and checkout the error message.→ "discover new m2e connectors" → proceed to install `Tycho Project Configurators` 
 
-1. Set target: Open file `(Project) de.tudresden.slr.target/de.tudresden.slr.target.target` in Eclipse → _Set as active target platform_ in the upper right
+1. Set target: In Model Explorer open file `de.tudresden.slr.target/de.tudresden.slr.target.target` in Eclipse → _Set as active target platform_ in the upper right
 
 1. Execute Xtext Build: Right-Click `(Project) de.tudresden.slr.model.taxonomy/src/de/tudresden/slr/model/taxonomy/GenerateTaxonomy.mwe2` → Run As... -> MWE2 Workflow→Console will open up→Confirm with `y` 
 

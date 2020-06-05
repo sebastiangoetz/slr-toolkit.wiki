@@ -6,7 +6,7 @@
 
 1. Run Eclipse with the root of [2.] as workspace
 
-1. Install `Maven Tycho Utilities` via _Help→Eclipse Market Place_
+1. Install [`Maven Tycho Utilities`](https://marketplace.eclipse.org/content/maven-tycho-utilities) via _Help→Eclipse Market Place_ 
 
 1. Install `BIRT, Xtext and Maven Integration (m2e)` via _Help→Install New Software... _
 

@@ -1,8 +1,8 @@
-## UI-Tests in this projects
+## UI-Tests in SLR-Toolkit
 - The UI is tested with RCP Testing Tools (RCPTT)
 	- RCPTT is a tool for creating and running UI test cases for an Eclipse RCP application
 	- The application under test (AUT) is started by RCPTT, then a given test is executed and the results are displayed
-	- Tests are written in Eclipse Command Language (ECL) a domain specific language for user interactions and assertions in certain contexts with Eclipse applications
+	- Tests are written in Eclipse Command Language (ECL) a domain-specific language for user interactions and assertions in certain contexts with Eclipse applications
 	- You can either write a test in ECL directly or use the recording mode, which records user interactions and assertions and then translates these into ECL
 
 ## Setting up RCPTT
@@ -20,7 +20,7 @@
 - This can trigger certain problems, e.g. when views are not where they are supposed to be or different states concerning the BibTex explorer or Taxonomy
 - A *Context* is a specification of a certain state of the AUT before executing a test
 	- Most importantly, a **specified state of the workspace** can be set and **temporary files** or **folders** relative to the AUT's workspace can be specified
-	- there are a few contexts in the *Context*-Folder of the uitests poroject
+	- there are a few contexts in the *Context*-Folder of the uitests project
 - for more information, see [https://www.eclipse.org/rcptt/documentation/userguide/contexts/default/](https://www.eclipse.org/rcptt/documentation/userguide/contexts/default/)
 
 ## Creating and editing tests
@@ -31,7 +31,7 @@
 - A *Control Panel* popup opens, the provided controls help to switch between *recording* and *assertion mode*
 - Your actions will be recorded and translated into ECL
 - Click your way through the application to reach a state you want to make assertions on
-- To make assertions, switch into the *asseriton mode* either by clicking the symbol next to the cursor symbol or by keyboard shortcut  (Alt + Shift + 7)
+- To make assertions, switch into the *assertion mode* either by clicking the symbol next to the cursor symbol or by keyboard shortcut  (Alt + Shift + 7)
 - Make assertions about SWT widgets by hovering over them, selecting these widgets and selecting the assertions in the *Assertion and Verification* window
 	- Children of SWT components can be traversed to in this assertion window
 	- most of the SWT API for a component can be used in the assertions
@@ -52,8 +52,8 @@
 - Easy rename fixes in e.g. wizards can break tests which made assertions about certain text components
 	- when possible, try to work around these type of assertion, but they cannot be avoided, e.g. when comparing states of editors or files
 - **Duplicate IDs** in the uitests project
-	- This error occurs after building the project with maven. The tests are copied into the target folder to be able to be executed by the RCPTT runner, therefore duplicate IDs for the same tests exists. The target folder can not be changed without breaking the runner. Just delete the target-Folder in the UI tests project to get rid of this error
-	- but when asked,** DON'T DELETE REFERENCES**! If done, you have to replace the contents of the ui tests plugin with these of the last commit and restart RCPTT.
+	- This error occurs after building the project with maven. The tests are copied into the target folder to be able to be executed by the RCPTT runner, therefore duplicate IDs for the same tests exist. The target folder can not be changed without breaking the runner. Just delete the target-Folder in the UI tests project to get rid of this error
+	- but when asked, **DON'T DELETE REFERENCES**! If done, you have to replace the contents of the ui tests plugin with these of the last commit and restart RCPTT.
 	- Hit F5 to refresh the project
 - Bugs in the toolkit make it hard to test
-	- e.g. (re)loading of BibTex entries makes problems sometimes, use workaround in BibTexTests (refresh a number of times, select projects,...)
+	- e.g. (re)loading of BibTex entries makes problems sometimes, use a workaround in BibTexTests (refresh a number of times, select projects,...)
